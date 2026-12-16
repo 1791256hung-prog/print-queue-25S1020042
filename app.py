@@ -24,3 +24,8 @@ def in_tiep():
 
 if __name__ == "__main__":
     print("Hàng đợi in phòng máy")
+    print("Gửi SV01 (10 trang):", gui_lenh_in("SV01", 10))      # True
+    print("Gửi SV01 trùng:", gui_lenh_in("SV01", 5))            # False
+    print("Gửi SV02 quá số trang:", gui_lenh_in("SV02", 25))    # False
+    print("Gửi SV02 (15 trang):", gui_lenh_in("SV02", 15))      # True
+
