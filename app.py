@@ -40,10 +40,16 @@ def in_tiep():
 
 if __name__ == "__main__":
     print("Hàng đợi in phòng máy")
-    print("Gửi SV01 (10 trang):", gui_lenh_in("SV01", 10))      # True
-    print("Gửi SV01 trùng:", gui_lenh_in("SV01", 5))            # False
-    print("Gửi SV02 quá số trang:", gui_lenh_in("SV02", 25))    # False
-    print("Gửi SV02 (15 trang):", gui_lenh_in("SV02", 15))      # True
+    print("Gửi SV01 (10 trang):", gui_lenh_in("SV01", 10))
+    print("Gửi SV01 trùng:", gui_lenh_in("SV01", 5))
+    print("Gửi SV02 quá số trang:", gui_lenh_in("SV02", 25))
+    print("Gửi SV02 (15 trang):", gui_lenh_in("SV02", 15))
     tong = xem_hang_doi()
     print("Tổng số trang đang chờ:", tong)
+    print("In lệnh 1 (tiền in):", in_tiep(), "| Giấy còn:", giay_con)
+    gui_lenh_in("SV03", 10)
+    print("In lệnh 2 (tiền in):", in_tiep(), "| Giấy còn:", giay_con)
+    print("In lệnh 3 thiếu giấy:", in_tiep(), "| Giấy còn:", giay_con)
+    print("Hàng đợi còn lại:")
+    xem_hang_doi()
 
