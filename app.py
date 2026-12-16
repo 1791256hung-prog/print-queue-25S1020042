@@ -36,4 +36,6 @@ if __name__ == "__main__":
     print("Gửi SV01 trùng:", gui_lenh_in("SV01", 5))            # False
     print("Gửi SV02 quá số trang:", gui_lenh_in("SV02", 25))    # False
     print("Gửi SV02 (15 trang):", gui_lenh_in("SV02", 15))      # True
+    tong = xem_hang_doi()
+    print("Tổng số trang đang chờ:", tong)
 
