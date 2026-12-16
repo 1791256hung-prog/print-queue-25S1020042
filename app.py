@@ -15,7 +15,15 @@ def gui_lenh_in(ma_sv, so_trang):
 
 
 def xem_hang_doi():
-    pass
+    if not hang_doi:
+        print("Hàng đợi đang trống.")
+        return 0
+    tong_trang = 0
+    for stt, lenh in enumerate(hang_doi, start=1):
+        print(f"{stt}. Mã SV: {lenh['ma_sv']} - Số trang: {lenh['so_trang']}")
+        tong_trang += lenh["so_trang"]
+    return tong_trang
+
 
 
 def in_tiep():
@@ -28,4 +36,6 @@ if __name__ == "__main__":
     print("Gửi SV01 trùng:", gui_lenh_in("SV01", 5))            # False
     print("Gửi SV02 quá số trang:", gui_lenh_in("SV02", 25))    # False
     print("Gửi SV02 (15 trang):", gui_lenh_in("SV02", 15))      # True
+    tong = xem_hang_doi()
+    print("Tổng số trang đang chờ:", tong)
 
